@@ -1,0 +1,225 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #0f172a;
+  background: #f8fafc;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, input, select { font: inherit; }
+
+.page-shell {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+  padding: 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero-grid, .kpi-grid, .charts-grid, .snapshots-grid {
+  display: grid;
+  gap: 18px;
+}
+
+.hero-grid { grid-template-columns: 1.6fr 1fr; }
+.kpi-grid { grid-template-columns: repeat(4, 1fr); margin-top: 18px; }
+.charts-grid { grid-template-columns: 1.4fr 1fr; margin-top: 18px; }
+.snapshots-grid { grid-template-columns: repeat(2, 1fr); margin-top: 18px; }
+
+.card, .hero-card {
+  background: rgba(255,255,255,0.95);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 24px;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
+  padding: 22px;
+}
+
+.dark-card {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: white;
+}
+
+.hero-card h1 {
+  margin: 12px 0 10px;
+  font-size: 40px;
+  line-height: 1.05;
+}
+
+.hero-card p { color: rgba(255,255,255,0.78); max-width: 700px; }
+.badge {
+  display: inline-flex;
+  padding: 8px 12px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 999px;
+  font-size: 13px;
+}
+
+.upload-card { display: flex; flex-direction: column; gap: 14px; }
+.upload-btn, .secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 18px;
+  cursor: pointer;
+}
+.upload-btn {
+  border: 1px dashed #94a3b8;
+  background: #f8fafc;
+}
+.secondary-btn {
+  border: 1px solid #cbd5e1;
+  background: white;
+}
+.source-box {
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  word-break: break-word;
+}
+
+.kpi-card {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+.kpi-value {
+  margin-top: 10px;
+  font-size: 30px;
+  font-weight: 700;
+}
+.icon-box {
+  width: 46px;
+  height: 46px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  background: #eef2ff;
+}
+.muted { color: #64748b; }
+.small { font-size: 14px; }
+
+.filters-card {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr;
+  gap: 14px;
+  align-items: center;
+}
+.search-wrap { position: relative; }
+.search-wrap input, .filters-card select {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 16px;
+  padding: 14px 14px 14px 40px;
+  background: white;
+}
+.filters-card select { padding-left: 14px; }
+.search-icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #64748b;
+}
+
+.tabs {
+  margin-top: 18px;
+  display: inline-flex;
+  gap: 8px;
+  padding: 6px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+}
+.tab {
+  border: 0;
+  background: transparent;
+  padding: 12px 18px;
+  border-radius: 14px;
+  cursor: pointer;
+}
+.tab.active {
+  background: #0f172a;
+  color: white;
+}
+
+.chart-card, .table-card, .template-card { margin-top: 18px; }
+.card-title {
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.chart-height { height: 340px; }
+
+.mini-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+.mini-box {
+  background: #f8fafc;
+  border-radius: 18px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.mini-box strong {
+  font-size: 28px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+  white-space: nowrap;
+}
+th { color: #475569; font-size: 14px; }
+.pill {
+  display: inline-flex;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #eef2ff;
+  font-size: 13px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+.chip {
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  padding: 8px 12px;
+  background: white;
+  font-size: 14px;
+}
+
+@media (max-width: 980px) {
+  .hero-grid, .kpi-grid, .charts-grid, .snapshots-grid, .filters-card {
+    grid-template-columns: 1fr;
+  }
+  .hero-card h1 { font-size: 30px; }
+}
